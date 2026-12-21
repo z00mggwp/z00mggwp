@@ -29,6 +29,7 @@ Also: [split-fair](https://z00mggwp.github.io/split-fair/) for shared expenses, 
 - **[photo-sorter](https://github.com/z00mggwp/photo-sorter)** puts years of photos into date folders, shows the plan first and can undo it. `Python`
 - **[bitrot-watch](https://github.com/z00mggwp/bitrot-watch)** finds files that silently broke before your backup copies the damage. `Python`
 - **[sub-fix](https://github.com/z00mggwp/sub-fix)** repairs subtitles that are late, drifting or full of broken letters. `Python`
+- **[link-rot](https://github.com/z00mggwp/link-rot)** finds broken links, images and anchors in your docs, also as a GitHub Action. `Python`
 - **[csv-doctor](https://github.com/z00mggwp/csv-doctor)** tells you which line of a CSV breaks the import, and writes a clean copy. `Python`
 - **[diskhog](https://github.com/z00mggwp/diskhog)** shows what is filling your disk. One file to download. `C++`
 
@@ -38,6 +39,21 @@ Also: [split-fair](https://z00mggwp.github.io/split-fair/) for shared expenses, 
 - **[stream-chat-overlay](https://z00mggwp.github.io/stream-chat-overlay/)** puts Twitch chat on screen with 7TV, BTTV and FFZ emotes.
 - **[chess-stream-overlay](https://z00mggwp.github.io/chess-stream-overlay/)** shows live Chess.com and Lichess ratings.
 - **[storyreel](https://github.com/z00mggwp/storyreel)** turns a story into a vertical video with voice and captions. `Python`
+
+## Popular projects I keep alive
+
+Their authors archived them, and people still use them. The API and settings stay the same, the bugs from their issue lists get fixed.
+
+| Fork | What works again |
+| --- | --- |
+| [ModernFlyouts](https://github.com/z00mggwp/ModernFlyouts) | Volume and lock key flyouts for Windows. The original can no longer be installed, this one is a folder you start. `C#` |
+| [win-vind](https://github.com/z00mggwp/win-vind) | Windows with the keys of Vim. Accented characters can be typed, and a mistake in the settings no longer closes it. `C++` |
+| [bongocat-osu](https://github.com/z00mggwp/bongocat-osu) | The cat that plays along on streams. Write `"W"` in the settings instead of `87`. `C++` |
+| [survey](https://github.com/z00mggwp/survey) | Terminal prompts for Go, now also in Git Bash, pipes and CI. `Go` |
+| [go-chart](https://github.com/z00mggwp/go-chart) | Charts in Go, with a script injection in SVG labels closed. `Go` |
+| [Eel](https://github.com/z00mggwp/Eel) | Desktop apps with Python and HTML. Other websites can no longer call your Python code. `Python` |
+| [fluent-ffmpeg](https://github.com/z00mggwp/node-fluent-ffmpeg) | ffmpeg from Node.js, working with ffmpeg 7 and 8. `JavaScript` |
+| [push.js](https://github.com/z00mggwp/push.js) | Browser notifications, with clicks that work on Android. `JavaScript` |
 
 <details>
 <summary><b>For developers working with AI</b></summary>
