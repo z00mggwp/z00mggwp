@@ -1,72 +1,61 @@
-<h1 align="center">Hi, I'm Engin 👋</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.svg">
+  <img src="img/banner-light.svg" alt="Engin Davut Berk. Free tools that open and just work. Malatya, Türkiye." width="100%">
+</picture>
 
-<p align="center">
-  📍 Malatya, Türkiye · part-time dev · vibecoder<br/>
-  I build free, open-source tools for <b>streamers</b>, <b>AI coding agents</b> and <b>LLM apps</b>,<br/>
-  in TypeScript, C#, C++, Python and plain HTML.<br/>
-  <sub>Yayıncılar, yapay zeka ajanları ve LLM uygulamaları için ücretsiz açık kaynak araçlar.</sub>
-</p>
+I make small free tools for problems that usually end in a signup form, a paywall or an upload. Part-time dev from Malatya, Türkiye. Every tool below is open source under MIT.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?logo=html5&logoColor=white" alt="HTML/CSS"/>
-  <img src="https://img.shields.io/badge/all%20projects-MIT-brightgreen" alt="MIT"/>
-</p>
+## Open one and try it
 
----
+They run in your browser. No account needed, and your files stay on your device.
 
-## 🎥 For streamers
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://z00mggwp.github.io/qr-forever/"><img src="img/qr-forever.jpg" alt="qr-forever"></a><br><b><a href="https://z00mggwp.github.io/qr-forever/">qr-forever</a></b><br>QR codes that never expire, with logo and Wi-Fi codes<br><sub><a href="https://github.com/z00mggwp/qr-forever">code</a></sub></td>
+    <td width="33%" valign="top"><a href="https://z00mggwp.github.io/pdf-desk/"><img src="img/pdf-desk.jpg" alt="pdf-desk"></a><br><b><a href="https://z00mggwp.github.io/pdf-desk/">pdf-desk</a></b><br>Merge, split, reorder and rotate PDFs<br><sub><a href="https://github.com/z00mggwp/pdf-desk">code</a></sub></td>
+    <td width="33%" valign="top"><a href="https://z00mggwp.github.io/obs-overlay-wizard/"><img src="img/obs-overlay-wizard.jpg" alt="Overlay Wizard"></a><br><b><a href="https://z00mggwp.github.io/obs-overlay-wizard/">Overlay Wizard</a></b><br>Answer 5 questions, get a full OBS stream pack<br><sub><a href="https://github.com/z00mggwp/obs-overlay-wizard">code</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://z00mggwp.github.io/exif-scrub/"><img src="img/exif-scrub.jpg" alt="exif-scrub"></a><br><b><a href="https://z00mggwp.github.io/exif-scrub/">exif-scrub</a></b><br>See and remove the location hidden in your photos<br><sub><a href="https://github.com/z00mggwp/exif-scrub">code</a></sub></td>
+    <td valign="top"><a href="https://z00mggwp.github.io/fit-kb/"><img src="img/fit-kb.jpg" alt="fit-kb"></a><br><b><a href="https://z00mggwp.github.io/fit-kb/">fit-kb</a></b><br>Make a photo fit “maximum 200 KB”<br><sub><a href="https://github.com/z00mggwp/fit-kb">code</a></sub></td>
+    <td valign="top"><a href="https://z00mggwp.github.io/cv-desk/"><img src="img/cv-desk.jpg" alt="cv-desk"></a><br><b><a href="https://z00mggwp.github.io/cv-desk/">cv-desk</a></b><br>A CV maker that is still free at the download button<br><sub><a href="https://github.com/z00mggwp/cv-desk">code</a></sub></td>
+  </tr>
+</table>
 
-Free, no signup. Open the link, set it up, paste it into OBS.
+Also: [split-fair](https://z00mggwp.github.io/split-fair/) for shared expenses, and [sub-tracker](https://z00mggwp.github.io/sub-tracker/) for what your subscriptions cost a year.
 
-| | What it does | Try it |
-| --- | --- | --- |
-| **[Overlay Wizard](https://github.com/z00mggwp/obs-overlay-wizard)** | Answer 5 questions, get a full matching stream pack: Starting Soon (with countdown), BRB, Ending, Gameplay and Just Chatting. One-click import into OBS. | [**Open →**](https://z00mggwp.github.io/obs-overlay-wizard/) |
-| **[nowplaying-overlay](https://github.com/z00mggwp/nowplaying-overlay)** | Shows the song you're playing (Spotify, Apple Music, YouTube, TIDAL…) on stream with cover art. No API keys. `C#` | [Download](https://github.com/z00mggwp/nowplaying-overlay/releases) |
-| **[stream-chat-overlay](https://github.com/z00mggwp/stream-chat-overlay)** | Twitch chat on stream with 7TV, BTTV and FFZ emotes, five styles, bot and `!command` filters. | [**Open →**](https://z00mggwp.github.io/stream-chat-overlay/) |
-| **[chess-stream-overlay](https://github.com/z00mggwp/chess-stream-overlay)** | Live Chess.com and Lichess rating, W/L/D and streak for chess streamers. | [**Open →**](https://z00mggwp.github.io/chess-stream-overlay/) |
-| **[storyreel](https://github.com/z00mggwp/storyreel)** | Turns a story into ready-to-post vertical videos: AI voice, word-by-word captions, animated scenes, Part 1/2/3. `Python` | [Repo](https://github.com/z00mggwp/storyreel) |
+## On your computer
 
-## 🤖 For AI coding agents (Claude Code, Cursor, Copilot…)
+- **[photo-sorter](https://github.com/z00mggwp/photo-sorter)** puts years of photos into date folders, shows the plan first and can undo it. `Python`
+- **[bitrot-watch](https://github.com/z00mggwp/bitrot-watch)** finds files that silently broke before your backup copies the damage. `Python`
+- **[sub-fix](https://github.com/z00mggwp/sub-fix)** repairs subtitles that are late, drifting or full of broken letters. `Python`
+- **[csv-doctor](https://github.com/z00mggwp/csv-doctor)** tells you which line of a CSV breaks the import, and writes a clean copy. `Python`
+- **[diskhog](https://github.com/z00mggwp/diskhog)** shows what is filling your disk. One file to download. `C++`
 
-| | What it does | |
-| --- | --- | --- |
-| **[mcp-skim](https://github.com/z00mggwp/mcp-skim)** | Local MCP server that cuts agent token usage: file outlines, symbol lookup, compact search, log compression. | [![npm](https://img.shields.io/npm/v/mcp-skim?label=npm)](https://www.npmjs.com/package/mcp-skim) |
-| **[skillcheck](https://github.com/z00mggwp/skillcheck)** | Lints and security-checks Agent Skills before you install them: pipe-to-shell, secrets, prompt injection, broken refs. GitHub Action included. | [![npm](https://img.shields.io/npm/v/agent-skillcheck?label=npm)](https://www.npmjs.com/package/agent-skillcheck) |
-| **[mcp-probe](https://github.com/z00mggwp/mcp-probe)** | Health-checks any MCP server (stdio or HTTP) and tells you how many tokens its tools cost. | |
-| **[agentrules](https://github.com/z00mggwp/agentrules)** | One `.rules/` folder → AGENTS.md, CLAUDE.md, Cursor, Copilot, Windsurf, Cline and Gemini rules, kept in sync. | |
-| **[agent-lessons](https://github.com/z00mggwp/agent-lessons)** | MCP server that lets agents remember lessons from past mistakes. | [![npm](https://img.shields.io/npm/v/agent-lessons-mcp?label=npm)](https://www.npmjs.com/package/agent-lessons-mcp) |
+## For streamers
 
-## 🧩 Libraries for LLM apps
+- **[nowplaying-overlay](https://github.com/z00mggwp/nowplaying-overlay)** shows the song you are playing, with no API keys. `C#`
+- **[stream-chat-overlay](https://z00mggwp.github.io/stream-chat-overlay/)** puts Twitch chat on screen with 7TV, BTTV and FFZ emotes.
+- **[chess-stream-overlay](https://z00mggwp.github.io/chess-stream-overlay/)** shows live Chess.com and Lichess ratings.
+- **[storyreel](https://github.com/z00mggwp/storyreel)** turns a story into a vertical video with voice and captions. `Python`
 
-| | What it does | |
-| --- | --- | --- |
-| **[json-salvage](https://github.com/z00mggwp/json-salvage)** | Repairs broken JSON from LLMs and validates it against a schema, fully typed. | [![npm](https://img.shields.io/npm/v/json-salvage?label=npm)](https://www.npmjs.com/package/json-salvage) |
-| **[logcloak](https://github.com/z00mggwp/logcloak)** | Masks personal data and secrets in logs and prompts: emails, cards, IBAN, TCKN, API keys. | [![npm](https://img.shields.io/npm/v/logcloak?label=npm)](https://www.npmjs.com/package/logcloak) |
-| **[strip-think](https://github.com/z00mggwp/strip-think)** | Removes `<think>` reasoning blocks from model output, streaming-safe. | [![npm](https://img.shields.io/npm/v/strip-think?label=npm)](https://www.npmjs.com/package/strip-think) |
+<details>
+<summary><b>For developers working with AI</b></summary>
+<br>
 
-## 🛠️ Command line
+| | |
+| --- | --- |
+| [mcp-skim](https://github.com/z00mggwp/mcp-skim) | MCP server that gives coding agents file outlines and compact search, so they read less. `npx mcp-skim` |
+| [mcp-probe](https://github.com/z00mggwp/mcp-probe) | Tests any MCP server and shows what its tools cost in tokens. `npx mcp-server-probe` |
+| [agentrules](https://github.com/z00mggwp/agentrules) | One rules folder, synced to every coding agent's format. `npx @z00m/agentrules` |
+| [skillcheck](https://github.com/z00mggwp/skillcheck) | Security check for agent skills before you install them. `npx agent-skillcheck` |
+| [agent-lessons](https://github.com/z00mggwp/agent-lessons) | Lets an agent remember its past mistakes. `npx agent-lessons-mcp` |
+| [json-salvage](https://github.com/z00mggwp/json-salvage) | Repairs broken JSON from language models, with types. |
+| [logcloak](https://github.com/z00mggwp/logcloak) | Masks personal data and keys in logs and prompts. |
+| [strip-think](https://github.com/z00mggwp/strip-think) | Removes reasoning blocks from streamed model output. |
 
-| | What it does | |
-| --- | --- | --- |
-| **[diskhog](https://github.com/z00mggwp/diskhog)** | Find what is eating your disk in seconds. Multi-threaded, Windows / Linux / macOS, single binary. `C++17` | [Releases](https://github.com/z00mggwp/diskhog/releases) |
+</details>
 
-```ts
-import { parse, s } from 'json-salvage';
-const user = parse(llmOutput, s.object({ name: s.string(), age: s.number() })); // typed & valid
+## Want to help?
 
-import { mask } from 'logcloak';
-mask('ali@example.com paid with 4111 1111 1111 1111'); // "[EMAIL] paid with [CARD]"
-```
-
-## 🤝 Contributing
-
-Every project has **good first issues**: new themes, new languages, new platforms (Kick, YouTube), docs and translations. Pick one:
-[search all of them →](https://github.com/search?q=user%3Az00mggwp+label%3A%22good+first+issue%22+state%3Aopen&type=issues)
-
-Thanks to everyone who has already sent a pull request: [@Ayushsingh0002](https://github.com/Ayushsingh0002) and [@AAD0098](https://github.com/AAD0098) 💛
-
-If one of these saves you time, a ⭐ helps other people find it.
+Every project has [good first issues](https://github.com/search?q=user%3Az00mggwp+label%3A%22good+first+issue%22+state%3Aopen&type=issues) that are small and clearly described. Thanks to [@Ayushsingh0002](https://github.com/Ayushsingh0002) and [@AAD0098](https://github.com/AAD0098), who already sent pull requests.
