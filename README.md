@@ -1,28 +1,58 @@
-<h1 align="center">Hi, I'm Engin Davut Berk 👋</h1>
+<h1 align="center">Hi, I'm Engin 👋</h1>
 
 <p align="center">
-  📍 Malatya, Türkiye · Part-time dev · vibecoder<br/><br/>
-  I build small, dependency-free open-source tools for <b>LLM apps</b> and <b>privacy-safe logging</b>.<br/>
-  <sub>LLM uygulamaları ve KVKK/GDPR uyumlu loglama için küçük, bağımlılıksız açık kaynak araçlar geliştiriyorum.</sub>
+  📍 Malatya, Türkiye · part-time dev · vibecoder<br/>
+  I build free, open-source tools for <b>streamers</b>, <b>AI coding agents</b> and <b>LLM apps</b>,<br/>
+  in TypeScript, C#, C++, Python and plain HTML.<br/>
+  <sub>Yayıncılar, yapay zeka ajanları ve LLM uygulamaları için ücretsiz açık kaynak araçlar.</sub>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML"/>
-  <img src="https://img.shields.io/badge/open%20source-MIT-brightgreen" alt="MIT"/>
+  <img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?logo=html5&logoColor=white" alt="HTML/CSS"/>
+  <img src="https://img.shields.io/badge/all%20projects-MIT-brightgreen" alt="MIT"/>
 </p>
 
 ---
 
-## 🛠️ Open-source projects
+## 🎥 For streamers
 
-| Project | What it does | |
+Free, no signup. Open the link, set it up, paste it into OBS.
+
+| | What it does | Try it |
 | --- | --- | --- |
-| **[json-salvage](https://github.com/z00mggwp/json-salvage)** | Repairs broken JSON from LLMs (markdown fences, prose, truncated output, bad quotes) and validates it against a schema with full TypeScript types. Works with zod / valibot via Standard Schema. | [![npm](https://img.shields.io/npm/v/json-salvage?label=npm)](https://www.npmjs.com/package/json-salvage) |
-| **[logcloak](https://github.com/z00mggwp/logcloak)** | Masks personal data and secrets in logs and LLM prompts — emails, phones, cards (Luhn), IBAN, Turkish ID (TCKN), SSN, IPs, API keys. Drop-in for console, pino and winston. | [![npm](https://img.shields.io/npm/v/logcloak?label=npm)](https://www.npmjs.com/package/logcloak) |
-| **[mcp-skim](https://github.com/z00mggwp/mcp-skim)** | Local MCP server that cuts token usage for Claude Code, Cursor and other AI coding agents — file outlines, symbol lookup, compact search, log compression (~88% fewer tokens in its benchmark). | [![npm](https://img.shields.io/npm/v/mcp-skim?label=npm)](https://www.npmjs.com/package/mcp-skim) |
-| **[storyreel](https://github.com/z00mggwp/storyreel)** | Turns a story into ready-to-post vertical videos for TikTok, Reels and Shorts — free AI voices, word-by-word captions, **animated AI-picture scenes**, auto Part 1/2/3, SRT subtitles, music ducking. One command, no editor. | [![PyPI](https://img.shields.io/pypi/v/storyreel?label=pypi)](https://pypi.org/project/storyreel/) |
+| **[Overlay Wizard](https://github.com/z00mggwp/obs-overlay-wizard)** | Answer 5 questions, get a full matching stream pack: Starting Soon (with countdown), BRB, Ending, Gameplay and Just Chatting. One-click import into OBS. | [**Open →**](https://z00mggwp.github.io/obs-overlay-wizard/) |
+| **[nowplaying-overlay](https://github.com/z00mggwp/nowplaying-overlay)** | Shows the song you're playing (Spotify, Apple Music, YouTube, TIDAL…) on stream with cover art. No API keys. `C#` | [Download](https://github.com/z00mggwp/nowplaying-overlay/releases) |
+| **[stream-chat-overlay](https://github.com/z00mggwp/stream-chat-overlay)** | Twitch chat on stream with 7TV, BTTV and FFZ emotes, five styles, bot and `!command` filters. | [**Open →**](https://z00mggwp.github.io/stream-chat-overlay/) |
+| **[chess-stream-overlay](https://github.com/z00mggwp/chess-stream-overlay)** | Live Chess.com and Lichess rating, W/L/D and streak for chess streamers. | [**Open →**](https://z00mggwp.github.io/chess-stream-overlay/) |
+| **[storyreel](https://github.com/z00mggwp/storyreel)** | Turns a story into ready-to-post vertical videos: AI voice, word-by-word captions, animated scenes, Part 1/2/3. `Python` | [Repo](https://github.com/z00mggwp/storyreel) |
+
+## 🤖 For AI coding agents (Claude Code, Cursor, Copilot…)
+
+| | What it does | |
+| --- | --- | --- |
+| **[mcp-skim](https://github.com/z00mggwp/mcp-skim)** | Local MCP server that cuts agent token usage: file outlines, symbol lookup, compact search, log compression. | [![npm](https://img.shields.io/npm/v/mcp-skim?label=npm)](https://www.npmjs.com/package/mcp-skim) |
+| **[skillcheck](https://github.com/z00mggwp/skillcheck)** | Lints and security-checks Agent Skills before you install them: pipe-to-shell, secrets, prompt injection, broken refs. GitHub Action included. | [![npm](https://img.shields.io/npm/v/agent-skillcheck?label=npm)](https://www.npmjs.com/package/agent-skillcheck) |
+| **[mcp-probe](https://github.com/z00mggwp/mcp-probe)** | Health-checks any MCP server (stdio or HTTP) and tells you how many tokens its tools cost. | |
+| **[agentrules](https://github.com/z00mggwp/agentrules)** | One `.rules/` folder → AGENTS.md, CLAUDE.md, Cursor, Copilot, Windsurf, Cline and Gemini rules, kept in sync. | |
+| **[agent-lessons](https://github.com/z00mggwp/agent-lessons)** | MCP server that lets agents remember lessons from past mistakes. | [![npm](https://img.shields.io/npm/v/agent-lessons-mcp?label=npm)](https://www.npmjs.com/package/agent-lessons-mcp) |
+
+## 🧩 Libraries for LLM apps
+
+| | What it does | |
+| --- | --- | --- |
+| **[json-salvage](https://github.com/z00mggwp/json-salvage)** | Repairs broken JSON from LLMs and validates it against a schema, fully typed. | [![npm](https://img.shields.io/npm/v/json-salvage?label=npm)](https://www.npmjs.com/package/json-salvage) |
+| **[logcloak](https://github.com/z00mggwp/logcloak)** | Masks personal data and secrets in logs and prompts: emails, cards, IBAN, TCKN, API keys. | [![npm](https://img.shields.io/npm/v/logcloak?label=npm)](https://www.npmjs.com/package/logcloak) |
+| **[strip-think](https://github.com/z00mggwp/strip-think)** | Removes `<think>` reasoning blocks from model output, streaming-safe. | [![npm](https://img.shields.io/npm/v/strip-think?label=npm)](https://www.npmjs.com/package/strip-think) |
+
+## 🛠️ Command line
+
+| | What it does | |
+| --- | --- | --- |
+| **[diskhog](https://github.com/z00mggwp/diskhog)** | Find what is eating your disk in seconds. Multi-threaded, Windows / Linux / macOS, single binary. `C++17` | [Releases](https://github.com/z00mggwp/diskhog/releases) |
 
 ```ts
 import { parse, s } from 'json-salvage';
@@ -34,19 +64,9 @@ mask('ali@example.com paid with 4111 1111 1111 1111'); // "[EMAIL] paid with [CA
 
 ## 🤝 Contributing
 
-All projects have beginner-friendly issues — new languages, new country rules, test cases from real model outputs,
-docs and translations are all welcome:
-
-- [json-salvage · good first issues](https://github.com/z00mggwp/json-salvage/labels/good%20first%20issue)
-- [logcloak · good first issues](https://github.com/z00mggwp/logcloak/labels/good%20first%20issue)
-- [mcp-skim · good first issues](https://github.com/z00mggwp/mcp-skim/labels/good%20first%20issue)
-- [storyreel · good first issues](https://github.com/z00mggwp/storyreel/labels/good%20first%20issue)
+Every project has **good first issues**: new themes, new languages, new platforms (Kick, YouTube), docs and translations. Pick one:
+[search all of them →](https://github.com/search?q=user%3Az00mggwp+label%3A%22good+first+issue%22+state%3Aopen&type=issues)
 
 Thanks to everyone who has already sent a pull request: [@Ayushsingh0002](https://github.com/Ayushsingh0002) and [@AAD0098](https://github.com/AAD0098) 💛
 
-If one of them saves you time, a ⭐ helps other people find it.
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=z00mggwp&show_icons=true&hide_border=true&theme=transparent" height="150" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=z00mggwp&layout=compact&hide_border=true&theme=transparent" height="150" alt="Top languages"/>
-</p>
+If one of these saves you time, a ⭐ helps other people find it.
