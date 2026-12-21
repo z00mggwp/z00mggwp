@@ -22,6 +22,7 @@
 | **[json-salvage](https://github.com/z00mggwp/json-salvage)** | Repairs broken JSON from LLMs (markdown fences, prose, truncated output, bad quotes) and validates it against a schema with full TypeScript types. Works with zod / valibot via Standard Schema. | [![npm](https://img.shields.io/npm/v/json-salvage?label=npm)](https://www.npmjs.com/package/json-salvage) |
 | **[logcloak](https://github.com/z00mggwp/logcloak)** | Masks personal data and secrets in logs and LLM prompts — emails, phones, cards (Luhn), IBAN, Turkish ID (TCKN), SSN, IPs, API keys. Drop-in for console, pino and winston. | [![npm](https://img.shields.io/npm/v/logcloak?label=npm)](https://www.npmjs.com/package/logcloak) |
 | **[mcp-skim](https://github.com/z00mggwp/mcp-skim)** | Local MCP server that cuts token usage for Claude Code, Cursor and other AI coding agents — file outlines, symbol lookup, compact search, log compression (~88% fewer tokens in its benchmark). | [![npm](https://img.shields.io/npm/v/mcp-skim?label=npm)](https://www.npmjs.com/package/mcp-skim) |
+| **[storyreel](https://github.com/z00mggwp/storyreel)** | Turns a story into ready-to-post vertical videos for TikTok, Reels and Shorts — free AI voices, word-by-word captions, title card, auto Part 1/2/3, music ducking. One command, no editor. | [![PyPI](https://img.shields.io/pypi/v/storyreel?label=pypi)](https://pypi.org/project/storyreel/) |
 
 ```ts
 import { parse, s } from 'json-salvage';
@@ -39,5 +40,6 @@ docs and translations are all welcome:
 - [json-salvage · good first issues](https://github.com/z00mggwp/json-salvage/labels/good%20first%20issue)
 - [logcloak · good first issues](https://github.com/z00mggwp/logcloak/labels/good%20first%20issue)
 - [mcp-skim · good first issues](https://github.com/z00mggwp/mcp-skim/labels/good%20first%20issue)
+- [storyreel · good first issues](https://github.com/z00mggwp/storyreel/labels/good%20first%20issue)
 
 If one of them saves you time, a ⭐ helps other people find it.
