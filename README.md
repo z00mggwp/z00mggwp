@@ -28,6 +28,8 @@ Also: [split-fair](https://z00mggwp.github.io/split-fair/) for shared expenses, 
 
 - **[undeletable](https://github.com/z00mggwp/undeletable)** deletes files that Windows cannot delete because of their name, such as `nul`. `C`
 - **[whatlocks](https://github.com/z00mggwp/whatlocks)** tells you which program keeps a file or folder open when Windows cannot delete it. `PowerShell`
+- **[typec-it](https://z00mggwp.github.io/typec-it/)** plans a USB-C port for any device: parts, wiring and the mistakes that kill things.
+- **[certdoctor](https://github.com/z00mggwp/certdoctor)** tells why a site opens in the browser but fails in curl, Java and Android. `Go`
 - **[sshdoctor](https://github.com/z00mggwp/sshdoctor)** tells why a server refuses your SSH key, and the command that fixes it. `Shell`
 - **[whykilled](https://github.com/z00mggwp/whykilled)** tells in plain words why Linux ended your program (`Killed`, exit code 137). `Rust`
 - **[whichjava](https://github.com/z00mggwp/whichjava)** tells which Java a jar needs and which installed one can run it, also for Minecraft servers. `Java`
@@ -46,6 +48,7 @@ Also: [split-fair](https://z00mggwp.github.io/split-fair/) for shared expenses, 
 - **[nowplaying-overlay](https://github.com/z00mggwp/nowplaying-overlay)** shows the song you are playing, with no API keys. `C#`
 - **[stream-chat-overlay](https://z00mggwp.github.io/stream-chat-overlay/)** puts Twitch chat on screen with 7TV, BTTV and FFZ emotes.
 - **[chess-stream-overlay](https://z00mggwp.github.io/chess-stream-overlay/)** shows live Chess.com and Lichess ratings.
+- **[crumple](https://z00mggwp.github.io/crumple/)** turns a picture into a wiggling paper cut-out for videos. The paper is generated, so there is nothing to credit.
 - **[storyreel](https://github.com/z00mggwp/storyreel)** turns a story into a vertical video with voice and captions. `Python`
 
 ## Popular projects I keep alive
