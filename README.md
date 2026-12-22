@@ -26,6 +26,7 @@ Also: [split-fair](https://z00mggwp.github.io/split-fair/) for shared expenses, 
 
 ## On your computer
 
+- **[whatlocks](https://github.com/z00mggwp/whatlocks)** tells you which program keeps a file or folder open when Windows cannot delete it. `PowerShell`
 - **[portleak](https://github.com/z00mggwp/portleak)** finds Docker ports that are open to everyone although your firewall is on. `Go`
 - **[MekOS](https://github.com/z00mggwp/mekos)** (beta, for virtual machines) is a calm Linux desktop with a menu bar and a dock that opens many Windows `.exe` files. `Shell`
 - **[photo-sorter](https://github.com/z00mggwp/photo-sorter)** puts years of photos into date folders, shows the plan first and can undo it. `Python`
@@ -48,6 +49,7 @@ Their authors archived them, and people still use them. The API and settings sta
 
 | Fork | What works again |
 | --- | --- |
+| [labelImg](https://github.com/z00mggwp/labelImg) | Draws boxes on images for YOLO datasets. It no longer closes while you draw, and no longer spoils `classes.txt`. `Python` |
 | [ModernFlyouts](https://github.com/z00mggwp/ModernFlyouts) | Volume and lock key flyouts for Windows. The original can no longer be installed, this one is a folder you start. `C#` |
 | [win-vind](https://github.com/z00mggwp/win-vind) | Windows with the keys of Vim. Accented characters can be typed, and a mistake in the settings no longer closes it. `C++` |
 | [bongocat-osu](https://github.com/z00mggwp/bongocat-osu) | The cat that plays along on streams. Write `"W"` in the settings instead of `87`. `C++` |
