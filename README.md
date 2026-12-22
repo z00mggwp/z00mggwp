@@ -55,6 +55,7 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [clipvise](https://github.com/z00mggwp/clipvise) squeezes a video under the size limit of Discord or e-mail. `C++`
 - [whichplugin](https://github.com/z00mggwp/whichplugin) finds the WordPress plugin that slows down or breaks a site, without visitors noticing. `PHP`
 - [takecheck](https://github.com/z00mggwp/takecheck) is an OBS plugin that notices a muted microphone or a black picture while you record. `C++`
+- [wrongpin](https://github.com/z00mggwp/wrongpin) tells you while compiling that an ESP32 or Arduino pin cannot do what you want. `C++`
 - [trojanoof](https://github.com/z00mggwp/trojanoof) is a Roblox Studio plugin that finds backdoors in free models. `Luau`
 - [padproof](https://github.com/z00mggwp/padproof) is a Godot add-on that tells whether your menu can be played with a controller, as on a Steam Deck. `GDScript`
 - [exportproof](https://github.com/z00mggwp/exportproof) is a Blender add-on that finds invisible faces, wrong scale and lost textures before you export to a game engine. `Python`
