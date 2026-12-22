@@ -29,8 +29,9 @@ Nothing is uploaded, the files stay on your computer.
 
 ### Forks
 
-The original projects are archived. I fix bugs that were still open in their issue lists.
+The original projects are archived or have gone quiet. I fix bugs that were still open in their issue lists.
 
+- [terminalizer](https://github.com/z00mggwp/terminalizer): makes GIFs of your terminal. No Electron any more, so it installs in seconds and works in Docker. `JavaScript`
 - [tui.editor](https://github.com/z00mggwp/tui.editor): Markdown and WYSIWYG editor for web pages. Works with React 18 and 19, and sends no statistics. `TypeScript`
 - [nativefier](https://github.com/z00mggwp/nativefier): turns any website into a desktop app. Electron 45 instead of 25, find in page, and popups that sign-in pages need. `TypeScript`
 - [labelImg](https://github.com/z00mggwp/labelImg): draws boxes on images for YOLO datasets. It no longer closes while you draw, and no longer spoils `classes.txt`. `Python`
