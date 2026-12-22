@@ -51,6 +51,7 @@ The original projects are archived. I fix bugs that were still open in their iss
 - [whykilled](https://github.com/z00mggwp/whykilled) tells in plain words why Linux ended your program (`Killed`, exit code 137). `Rust`
 - [sshdoctor](https://github.com/z00mggwp/sshdoctor) tells why a server refuses your SSH key, and the command that fixes it. `Shell`
 - [certdoctor](https://github.com/z00mggwp/certdoctor) tells why a site opens in the browser but fails in curl, Java and Android. `Go`
+- [modmedic](https://github.com/z00mggwp/modmedic) looks into a Minecraft mods folder and tells which file keeps the game from starting. `Java`
 - [whichjava](https://github.com/z00mggwp/whichjava) tells which Java a jar needs and which installed one can run it, also for Minecraft servers. `Java`
 - [portleak](https://github.com/z00mggwp/portleak) finds Docker ports that are open to everyone although your firewall is on. `Go`
 - [stlmedic](https://github.com/z00mggwp/stlmedic) tells why a 3D model does not print well, and repairs it. `Rust`
