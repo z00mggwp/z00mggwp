@@ -46,6 +46,7 @@ The original projects are archived. I fix bugs that were still open in their iss
 ### Finding out why something broke
 
 - [whowoke](https://github.com/z00mggwp/whowoke) tells what woke your Windows computer at night, and how to stop it. `Rust`
+- [whoselag](https://github.com/z00mggwp/whoselag) tells whether lag comes from your Wi-Fi, your provider or the server. `Go`
 - [whatlocks](https://github.com/z00mggwp/whatlocks) tells you which program keeps a file or folder open when Windows cannot delete it. `PowerShell`
 - [undeletable](https://github.com/z00mggwp/undeletable) deletes files that Windows cannot delete because of their name, such as `nul`. `C`
 - [whykilled](https://github.com/z00mggwp/whykilled) tells in plain words why Linux ended your program (`Killed`, exit code 137). `Rust`
