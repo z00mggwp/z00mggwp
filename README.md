@@ -46,6 +46,7 @@ The original projects are archived. I fix bugs that were still open in their iss
 ### Finding out why something broke
 
 - [whowoke](https://github.com/z00mggwp/whowoke) tells what woke your Windows computer at night, and how to stop it. `Rust`
+- [whatgrew](https://github.com/z00mggwp/whatgrew) remembers your disk and tells which folders grew since last time. `C++`
 - [wontstart](https://github.com/z00mggwp/wontstart) tells why a Windows program does not start: missing DLL, Visual C++, .NET or `0xc000007b`. `C#`
 - [whoselag](https://github.com/z00mggwp/whoselag) tells whether lag comes from your Wi-Fi, your provider or the server. `Go`
 - [whatlocks](https://github.com/z00mggwp/whatlocks) tells you which program keeps a file or folder open when Windows cannot delete it. `PowerShell`
