@@ -55,6 +55,7 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [clipvise](https://github.com/z00mggwp/clipvise) squeezes a video under the size limit of Discord or e-mail. `C++`
 - [whichplugin](https://github.com/z00mggwp/whichplugin) finds the WordPress plugin that slows down or breaks a site, without visitors noticing. `PHP`
 - [takecheck](https://github.com/z00mggwp/takecheck) is an OBS plugin that notices a muted microphone or a black picture while you record. `C++`
+- [cutproof](https://github.com/z00mggwp/cutproof) checks in Inkscape whether a drawing is ready for the laser cutter: lines cut twice, open outlines, forgotten dots. `Python`
 - [sumthing-wrong](https://github.com/z00mggwp/sumthing-wrong) finds out why a LibreOffice sheet calculates something else than you think. `LibreOffice Basic`
 - [wrongpin](https://github.com/z00mggwp/wrongpin) tells you while compiling that an ESP32 or Arduino pin cannot do what you want. `C++`
 - [trojanoof](https://github.com/z00mggwp/trojanoof) is a Roblox Studio plugin that finds backdoors in free models. `Luau`
