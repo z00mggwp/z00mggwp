@@ -26,6 +26,7 @@ Also: [split-fair](https://z00mggwp.github.io/split-fair/) for shared expenses, 
 
 ## On your computer
 
+- **[undeletable](https://github.com/z00mggwp/undeletable)** deletes files that Windows cannot delete because of their name, such as `nul`. `C`
 - **[whatlocks](https://github.com/z00mggwp/whatlocks)** tells you which program keeps a file or folder open when Windows cannot delete it. `PowerShell`
 - **[whykilled](https://github.com/z00mggwp/whykilled)** tells in plain words why Linux ended your program (`Killed`, exit code 137). `Rust`
 - **[whichjava](https://github.com/z00mggwp/whichjava)** tells which Java a jar needs and which installed one can run it, also for Minecraft servers. `Java`
