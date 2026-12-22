@@ -31,6 +31,7 @@ Nothing is uploaded, the files stay on your computer.
 
 The original projects are archived. I fix bugs that were still open in their issue lists.
 
+- [tui.editor](https://github.com/z00mggwp/tui.editor): Markdown and WYSIWYG editor for web pages. Works with React 18 and 19, and sends no statistics. `TypeScript`
 - [nativefier](https://github.com/z00mggwp/nativefier): turns any website into a desktop app. Electron 45 instead of 25, find in page, and popups that sign-in pages need. `TypeScript`
 - [labelImg](https://github.com/z00mggwp/labelImg): draws boxes on images for YOLO datasets. It no longer closes while you draw, and no longer spoils `classes.txt`. `Python`
 - [ModernFlyouts](https://github.com/z00mggwp/ModernFlyouts): volume and lock key flyouts for Windows. The original can no longer be installed, this one is a folder you start. `C#`
@@ -44,6 +45,7 @@ The original projects are archived. I fix bugs that were still open in their iss
 
 ### Finding out why something broke
 
+- [whowoke](https://github.com/z00mggwp/whowoke) tells what woke your Windows computer at night, and how to stop it. `Rust`
 - [whatlocks](https://github.com/z00mggwp/whatlocks) tells you which program keeps a file or folder open when Windows cannot delete it. `PowerShell`
 - [undeletable](https://github.com/z00mggwp/undeletable) deletes files that Windows cannot delete because of their name, such as `nul`. `C`
 - [whykilled](https://github.com/z00mggwp/whykilled) tells in plain words why Linux ended your program (`Killed`, exit code 137). `Rust`
