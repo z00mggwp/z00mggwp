@@ -26,6 +26,7 @@ Also: [split-fair](https://z00mggwp.github.io/split-fair/) for shared expenses, 
 
 ## On your computer
 
+- **[portleak](https://github.com/z00mggwp/portleak)** finds Docker ports that are open to everyone although your firewall is on. `Go`
 - **[MekOS](https://github.com/z00mggwp/mekos)** (beta, for virtual machines) is a calm Linux desktop with a menu bar and a dock that opens many Windows `.exe` files. `Shell`
 - **[photo-sorter](https://github.com/z00mggwp/photo-sorter)** puts years of photos into date folders, shows the plan first and can undo it. `Python`
 - **[bitrot-watch](https://github.com/z00mggwp/bitrot-watch)** finds files that silently broke before your backup copies the damage. `Python`
