@@ -52,6 +52,7 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [fakestick](https://github.com/z00mggwp/fakestick) finds out whether a 2 TB USB stick really holds 2 TB. `C#`
 - [whosead](https://github.com/z00mggwp/whosead) names the Android app behind a pop-up ad. `Kotlin`
 - [clipvise](https://github.com/z00mggwp/clipvise) squeezes a video under the size limit of Discord or e-mail. `C++`
+- [whichplugin](https://github.com/z00mggwp/whichplugin) finds the WordPress plugin that slows down or breaks a site, without visitors noticing. `PHP`
 - [whatgrew](https://github.com/z00mggwp/whatgrew) remembers your disk and tells which folders grew since last time. `C++`
 - [wontstart](https://github.com/z00mggwp/wontstart) tells why a Windows program does not start: missing DLL, Visual C++, .NET or `0xc000007b`. `C#`
 - [whoselag](https://github.com/z00mggwp/whoselag) tells whether lag comes from your Wi-Fi, your provider or the server. `Go`
