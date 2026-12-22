@@ -1,9 +1,46 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.svg">
-  <img src="img/banner-light.svg" alt="Engin Davut Berk. Free tools that open and just work. Malatya, Türkiye." width="100%">
-</picture>
+<img src="img/banner.jpg" alt="A workbench at night with a peephole, a USB cable with a snail on it and a small glowing cooling tower. Engin Davut Berk. Small free tools that open and just work. Malatya, Türkiye." width="100%">
 
-I make small free tools for problems that usually end in a signup form, a paywall or an upload. Part-time dev from Malatya, Türkiye. Every tool below is open source under MIT.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=z00mggwp&label=Profile%20views&color=c4531c&style=for-the-badge" alt="Profile views">
+  <a href="https://github.com/z00mggwp?tab=followers"><img src="https://img.shields.io/github/followers/z00mggwp?style=for-the-badge&label=Followers&color=1b2a4a" alt="Followers"></a>
+  <a href="https://github.com/z00mggwp?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fz00mggwp&query=%24.public_repos&style=for-the-badge&label=Projects&color=2f6b1f" alt="Projects"></a>
+</p>
+
+I make small free tools for problems that usually end in a signup form, a paywall or an hour of searching. Part-time dev from Malatya, Türkiye. My own projects are open source under MIT.
+
+## New
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/z00mggwp/peephole"><img src="img/peephole.jpg" alt="peephole"></a><br><b><a href="https://github.com/z00mggwp/peephole">peephole</a></b> <code>C#</code><br>Which program used your microphone or camera, and when? Windows knows, this shows it and warns you.</td>
+    <td width="50%" valign="top"><a href="https://github.com/z00mggwp/slowport"><img src="img/slowport.jpg" alt="slowport"></a><br><b><a href="https://github.com/z00mggwp/slowport">slowport</a></b> <code>C++</code><br>Your fast USB disk may run at a tenth of its speed. Finds the slow socket, hub or cable.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/z00mggwp/sesame-dpi"><img src="img/sesame-dpi.jpg" alt="SesameDPI"></a><br><b><a href="https://github.com/z00mggwp/sesame-dpi">SesameDPI</a></b> <code>C#</code><br>Opens sites that are blocked by deep packet inspection, for everything or only for the apps you choose.</td>
+    <td width="50%" valign="top"><a href="https://github.com/z00mggwp/gobbos"><img src="img/gobbos.jpg" alt="GobbOS"></a><br><b><a href="https://github.com/z00mggwp/gobbos">GobbOS</a></b> <code>Shell</code><br>A Linux desktop run by a goblin next to a leaking reactor. Beta, for virtual machines.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://z00mggwp.github.io/typec-it/"><img src="img/typec-it.jpg" alt="typec-it"></a><br><b><a href="https://z00mggwp.github.io/typec-it/">typec-it</a></b> <code>JavaScript</code><br>Put a USB-C port on anything: the parts, the wiring and the mistakes that kill things.</td>
+    <td width="50%" valign="top"><a href="https://z00mggwp.github.io/crumple/"><img src="img/crumple.jpg" alt="crumple"></a><br><b><a href="https://z00mggwp.github.io/crumple/">crumple</a></b> <code>JavaScript</code><br>Turns a picture into a wiggling paper cut-out for videos. The paper is generated, so nothing to credit.</td>
+  </tr>
+</table>
+
+## Popular projects I keep alive
+
+Their authors archived them, and people still use them. I fix the bugs from their issue lists and keep the settings as they were.
+
+| Fork | What works again |
+| --- | --- |
+| [nativefier](https://github.com/z00mggwp/nativefier) | Turns any website into a desktop app. Electron 45 instead of 25, find in page, and popups that sign-in pages need. `TypeScript` |
+| [labelImg](https://github.com/z00mggwp/labelImg) | Draws boxes on images for YOLO datasets. It no longer closes while you draw, and no longer spoils `classes.txt`. `Python` |
+| [ModernFlyouts](https://github.com/z00mggwp/ModernFlyouts) | Volume and lock key flyouts for Windows. The original can no longer be installed, this one is a folder you start. `C#` |
+| [win-vind](https://github.com/z00mggwp/win-vind) | Windows with the keys of Vim. Accented characters can be typed, and a mistake in the settings no longer closes it. `C++` |
+| [bongocat-osu](https://github.com/z00mggwp/bongocat-osu) | The cat that plays along on streams. Write `"W"` in the settings instead of `87`. `C++` |
+| [survey](https://github.com/z00mggwp/survey) | Terminal prompts for Go, now also in Git Bash, pipes and CI. `Go` |
+| [go-chart](https://github.com/z00mggwp/go-chart) | Charts in Go, with a script injection in SVG labels closed. `Go` |
+| [Eel](https://github.com/z00mggwp/Eel) | Desktop apps with Python and HTML. Other websites can no longer call your Python code. `Python` |
+| [fluent-ffmpeg](https://github.com/z00mggwp/node-fluent-ffmpeg) | ffmpeg from Node.js, working with ffmpeg 7 and 8. `JavaScript` |
+| [push.js](https://github.com/z00mggwp/push.js) | Browser notifications, with clicks that work on Android. `JavaScript` |
 
 ## Open one and try it
 
@@ -24,51 +61,45 @@ They run in your browser. No account needed, and your files stay on your device.
 
 Also: [split-fair](https://z00mggwp.github.io/split-fair/) for shared expenses, and [sub-tracker](https://z00mggwp.github.io/sub-tracker/) for what your subscriptions cost a year.
 
-## On your computer
+## "Why does this not work?"
 
-- **[undeletable](https://github.com/z00mggwp/undeletable)** deletes files that Windows cannot delete because of their name, such as `nul`. `C`
+Small programs that answer one question and tell you the fix.
+
 - **[whatlocks](https://github.com/z00mggwp/whatlocks)** tells you which program keeps a file or folder open when Windows cannot delete it. `PowerShell`
-- **[stlmedic](https://github.com/z00mggwp/stlmedic)** tells why a 3D model does not print well, and repairs it. `Rust`
-- **[typec-it](https://z00mggwp.github.io/typec-it/)** plans a USB-C port for any device: parts, wiring and the mistakes that kill things.
-- **[certdoctor](https://github.com/z00mggwp/certdoctor)** tells why a site opens in the browser but fails in curl, Java and Android. `Go`
-- **[sshdoctor](https://github.com/z00mggwp/sshdoctor)** tells why a server refuses your SSH key, and the command that fixes it. `Shell`
+- **[undeletable](https://github.com/z00mggwp/undeletable)** deletes files that Windows cannot delete because of their name, such as `nul`. `C`
 - **[whykilled](https://github.com/z00mggwp/whykilled)** tells in plain words why Linux ended your program (`Killed`, exit code 137). `Rust`
+- **[sshdoctor](https://github.com/z00mggwp/sshdoctor)** tells why a server refuses your SSH key, and the command that fixes it. `Shell`
+- **[certdoctor](https://github.com/z00mggwp/certdoctor)** tells why a site opens in the browser but fails in curl, Java and Android. `Go`
 - **[whichjava](https://github.com/z00mggwp/whichjava)** tells which Java a jar needs and which installed one can run it, also for Minecraft servers. `Java`
 - **[portleak](https://github.com/z00mggwp/portleak)** finds Docker ports that are open to everyone although your firewall is on. `Go`
-- **[meltdown](https://github.com/z00mggwp/meltdown)** is a game: three minutes alone with a reactor, in your terminal. `C`
-- **[GobbOS](https://github.com/z00mggwp/gobbos)** (for virtual machines) is the same base, run by a goblin next to a leaking reactor. `Shell`
+- **[stlmedic](https://github.com/z00mggwp/stlmedic)** tells why a 3D model does not print well, and repairs it. `Rust`
+- **[csv-doctor](https://github.com/z00mggwp/csv-doctor)** tells you which line of a CSV breaks the import, and writes a clean copy. `Python`
+- **[sub-fix](https://github.com/z00mggwp/sub-fix)** repairs subtitles that are late, drifting or full of broken letters. `Python`
+
+<details>
+<summary><b>More: files, games and another desktop</b></summary>
+<br>
+
 - **[MekOS](https://github.com/z00mggwp/mekos)** (beta, for virtual machines) is a calm Linux desktop with a menu bar and a dock that opens many Windows `.exe` files. `Shell`
+- **[meltdown](https://github.com/z00mggwp/meltdown)** is a game: three minutes alone with a reactor, in your terminal. `C`
 - **[photo-sorter](https://github.com/z00mggwp/photo-sorter)** puts years of photos into date folders, shows the plan first and can undo it. `Python`
 - **[bitrot-watch](https://github.com/z00mggwp/bitrot-watch)** finds files that silently broke before your backup copies the damage. `Python`
-- **[sub-fix](https://github.com/z00mggwp/sub-fix)** repairs subtitles that are late, drifting or full of broken letters. `Python`
 - **[link-rot](https://github.com/z00mggwp/link-rot)** finds broken links, images and anchors in your docs, also as a GitHub Action. `Python`
-- **[csv-doctor](https://github.com/z00mggwp/csv-doctor)** tells you which line of a CSV breaks the import, and writes a clean copy. `Python`
 - **[diskhog](https://github.com/z00mggwp/diskhog)** shows what is filling your disk. One file to download. `C++`
 
-## For streamers
+</details>
+
+<details>
+<summary><b>For streamers and video makers</b></summary>
+<br>
 
 - **[nowplaying-overlay](https://github.com/z00mggwp/nowplaying-overlay)** shows the song you are playing, with no API keys. `C#`
 - **[stream-chat-overlay](https://z00mggwp.github.io/stream-chat-overlay/)** puts Twitch chat on screen with 7TV, BTTV and FFZ emotes.
 - **[chess-stream-overlay](https://z00mggwp.github.io/chess-stream-overlay/)** shows live Chess.com and Lichess ratings.
-- **[crumple](https://z00mggwp.github.io/crumple/)** turns a picture into a wiggling paper cut-out for videos. The paper is generated, so there is nothing to credit.
 - **[gobvoice](https://github.com/z00mggwp/gobvoice)** turns your voice into a goblin, a robot or a far-away radio, for recordings and live. `Python`
 - **[storyreel](https://github.com/z00mggwp/storyreel)** turns a story into a vertical video with voice and captions. `Python`
 
-## Popular projects I keep alive
-
-Their authors archived them, and people still use them. The API and settings stay the same, the bugs from their issue lists get fixed.
-
-| Fork | What works again |
-| --- | --- |
-| [labelImg](https://github.com/z00mggwp/labelImg) | Draws boxes on images for YOLO datasets. It no longer closes while you draw, and no longer spoils `classes.txt`. `Python` |
-| [ModernFlyouts](https://github.com/z00mggwp/ModernFlyouts) | Volume and lock key flyouts for Windows. The original can no longer be installed, this one is a folder you start. `C#` |
-| [win-vind](https://github.com/z00mggwp/win-vind) | Windows with the keys of Vim. Accented characters can be typed, and a mistake in the settings no longer closes it. `C++` |
-| [bongocat-osu](https://github.com/z00mggwp/bongocat-osu) | The cat that plays along on streams. Write `"W"` in the settings instead of `87`. `C++` |
-| [survey](https://github.com/z00mggwp/survey) | Terminal prompts for Go, now also in Git Bash, pipes and CI. `Go` |
-| [go-chart](https://github.com/z00mggwp/go-chart) | Charts in Go, with a script injection in SVG labels closed. `Go` |
-| [Eel](https://github.com/z00mggwp/Eel) | Desktop apps with Python and HTML. Other websites can no longer call your Python code. `Python` |
-| [fluent-ffmpeg](https://github.com/z00mggwp/node-fluent-ffmpeg) | ffmpeg from Node.js, working with ffmpeg 7 and 8. `JavaScript` |
-| [push.js](https://github.com/z00mggwp/push.js) | Browser notifications, with clicks that work on Android. `JavaScript` |
+</details>
 
 <details>
 <summary><b>For developers working with AI</b></summary>
