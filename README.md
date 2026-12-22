@@ -31,6 +31,7 @@ Nothing is uploaded, the files stay on your computer.
 
 The original projects are archived or have gone quiet. I fix bugs that were still open in their issue lists.
 
+- [draggable](https://github.com/z00mggwp/draggable): drag and drop for web pages. Works with the keyboard, and the item stays under the pointer on zoomed pages. `JavaScript`
 - [terminalizer](https://github.com/z00mggwp/terminalizer): makes GIFs of your terminal. No Electron any more, so it installs in seconds and works in Docker. `JavaScript`
 - [tui.editor](https://github.com/z00mggwp/tui.editor): Markdown and WYSIWYG editor for web pages. Works with React 18 and 19, and sends no statistics. `TypeScript`
 - [nativefier](https://github.com/z00mggwp/nativefier): turns any website into a desktop app. Electron 45 instead of 25, find in page, and popups that sign-in pages need. `TypeScript`
@@ -53,6 +54,7 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [whosead](https://github.com/z00mggwp/whosead) names the Android app behind a pop-up ad. `Kotlin`
 - [clipvise](https://github.com/z00mggwp/clipvise) squeezes a video under the size limit of Discord or e-mail. `C++`
 - [whichplugin](https://github.com/z00mggwp/whichplugin) finds the WordPress plugin that slows down or breaks a site, without visitors noticing. `PHP`
+- [takecheck](https://github.com/z00mggwp/takecheck) is an OBS plugin that notices a muted microphone or a black picture while you record. `C++`
 - [whatgrew](https://github.com/z00mggwp/whatgrew) remembers your disk and tells which folders grew since last time. `C++`
 - [wontstart](https://github.com/z00mggwp/wontstart) tells why a Windows program does not start: missing DLL, Visual C++, .NET or `0xc000007b`. `C#`
 - [whoselag](https://github.com/z00mggwp/whoselag) tells whether lag comes from your Wi-Fi, your provider or the server. `Go`
