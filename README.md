@@ -58,6 +58,7 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [clipvise](https://github.com/z00mggwp/clipvise) squeezes a video under the size limit of Discord or e-mail. `C++`
 - [whichplugin](https://github.com/z00mggwp/whichplugin) finds the WordPress plugin that slows down or breaks a site, without visitors noticing. `PHP`
 - [takecheck](https://github.com/z00mggwp/takecheck) is an OBS plugin that notices a muted microphone or a black picture while you record. `C++`
+- [wontscan](https://github.com/z00mggwp/wontscan) tells you why your QR code will not scan, before you print it. `JavaScript`
 - [stuckat60](https://github.com/z00mggwp/stuckat60) finds out why your 144 Hz monitor runs at 60 and fixes what it can. `C#`
 - [keyrefused](https://github.com/z00mggwp/keyrefused) finds out on the server why it says "Permission denied (publickey)". `Shell`
 - [slowstop](https://github.com/z00mggwp/slowstop) finds out why `docker stop` takes 10 seconds, and what to change. `Go`
