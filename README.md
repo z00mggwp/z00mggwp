@@ -150,6 +150,7 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 <details>
 <summary>Tools for coding agents and language models</summary>
 
+- [ForkCode](https://github.com/z00mggwp/forkcode): coding agent for Windows with its own editor. Works with Ollama and most providers, and asks before it runs anything. `C#`
 - [mcp-skim](https://github.com/z00mggwp/mcp-skim): MCP server that gives coding agents file outlines and compact search, so they read less. `npx mcp-skim`
 - [mcp-probe](https://github.com/z00mggwp/mcp-probe): tests any MCP server and shows what its tools cost in tokens. `npx mcp-server-probe`
 - [agentrules](https://github.com/z00mggwp/agentrules): one rules folder, synced to every coding agent's format. `npx @z00m/agentrules`
