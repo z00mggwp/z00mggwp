@@ -17,6 +17,8 @@ I mostly build small programs that answer one annoying question: **why is this b
 </tr>
 </table>
 
+The Windows programs also install with [Scoop](https://github.com/z00mggwp/scoop-bucket): 19 of them, one command each.
+
 All free, no accounts. slowport has only been tried on USB 2 hardware so far, and stuckat60 not yet on a real 144 Hz monitor. If you have one, tell me how it went.
 
 ## Why is it broken?
