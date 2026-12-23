@@ -56,6 +56,8 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [clipvise](https://github.com/z00mggwp/clipvise) squeezes a video under the size limit of Discord or e-mail. `C++`
 - [whichplugin](https://github.com/z00mggwp/whichplugin) finds the WordPress plugin that slows down or breaks a site, without visitors noticing. `PHP`
 - [takecheck](https://github.com/z00mggwp/takecheck) is an OBS plugin that notices a muted microphone or a black picture while you record. `C++`
+- [paidfor](https://github.com/z00mggwp/paidfor) prints a receipt for your PC: which parts run slower than what you paid for. `C#`
+- [permblame](https://github.com/z00mggwp/permblame) shows which library brought each permission into an Android app. `Kotlin`
 - [losable](https://github.com/z00mggwp/losable) shows which data your Docker containers lose when they are recreated. `Rust`
 - [oddcell](https://github.com/z00mggwp/oddcell) finds the cell in LibreOffice Calc that does not fit the ones around it. `Python`
 - [ufwlied](https://github.com/z00mggwp/ufwlied) shows which Docker ports the internet can reach although your firewall says no. `Go`
