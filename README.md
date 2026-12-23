@@ -56,6 +56,7 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [clipvise](https://github.com/z00mggwp/clipvise) squeezes a video under the size limit of Discord or e-mail. `C++`
 - [whichplugin](https://github.com/z00mggwp/whichplugin) finds the WordPress plugin that slows down or breaks a site, without visitors noticing. `PHP`
 - [takecheck](https://github.com/z00mggwp/takecheck) is an OBS plugin that notices a muted microphone or a black picture while you record. `C++`
+- [keyrefused](https://github.com/z00mggwp/keyrefused) finds out on the server why it says "Permission denied (publickey)". `Shell`
 - [slowstop](https://github.com/z00mggwp/slowstop) finds out why `docker stop` takes 10 seconds, and what to change. `Go`
 - [sessionjam](https://github.com/z00mggwp/sessionjam) finds the PHP pages that make each other wait for the session. `PHP`
 - [ripple](https://github.com/z00mggwp/ripple) shows why a small change compiles half of your Elixir project again. `Elixir`
