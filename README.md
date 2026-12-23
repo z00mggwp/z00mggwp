@@ -106,6 +106,7 @@ Nothing is uploaded, the files stay on your computer.
 
 The original projects are archived or have gone quiet. I fix bugs that were still open in their issue lists.
 
+- [PySnooper](https://github.com/z00mggwp/PySnooper): the archived debugger that logs every line and variable. Now follows async code, and whole scripts without changing them. `Python`
 - [PanModal](https://github.com/z00mggwp/PanModal): Slack's archived bottom sheet for iOS, which stayed empty since iOS 17.1. Works up to iOS 26 again. `Swift`
 - [jsoniter](https://github.com/z00mggwp/jsoniter): the archived json-iterator for Go, without its crashes and wrong results. One line in go.mod, no code changes. `Go`
 - [flexbox-layout](https://github.com/z00mggwp/flexbox-layout): Google's archived FlexboxLayout for Android, without its crashes in RecyclerView and with a gap. `Java`
