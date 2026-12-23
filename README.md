@@ -1,20 +1,92 @@
 # Engin Davut Berk
 
-Part-time dev in Malatya, Türkiye. I mostly write Windows programs, command line tools and pages that run in the browser.
+I mostly build small programs that answer one annoying question: **why is this broken?** Part-time dev in Malatya, Türkiye.
 
-![SesameDPI, slowport and peephole](img/windows.png)
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/z00mggwp/stuckat60"><img src="img/stuckat60.png" alt="stuckat60"></a><br><b><a href="https://github.com/z00mggwp/stuckat60">stuckat60</a></b><br>Why your 144 Hz monitor runs at 60, and a button to fix it.</td>
+<td width="50%" valign="top"><a href="https://github.com/z00mggwp/wontscan"><img src="img/wontscan.png" alt="wontscan"></a><br><b><a href="https://github.com/z00mggwp/wontscan">wontscan</a></b><br>Why your QR code will not scan, before you print 5,000 of them.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/z00mggwp/peephole"><img src="img/peephole.png" alt="peephole"></a><br><b><a href="https://github.com/z00mggwp/peephole">peephole</a></b><br>Which program used your microphone or camera, and when.</td>
+<td width="50%" valign="top"><a href="https://github.com/z00mggwp/sesame-dpi"><img src="img/sesame-dpi.png" alt="sesame-dpi"></a><br><b><a href="https://github.com/z00mggwp/sesame-dpi">SesameDPI</a></b><br>Opens sites blocked by deep packet inspection, for all or only some apps.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/z00mggwp/slowport"><img src="img/slowport.png" alt="slowport"></a><br><b><a href="https://github.com/z00mggwp/slowport">slowport</a></b><br>The USB socket, hub or cable that makes a fast disk slow.</td>
+<td width="50%" valign="top"><a href="https://github.com/z00mggwp/paidfor"><img src="img/paidfor.png" alt="paidfor"></a><br><b><a href="https://github.com/z00mggwp/paidfor">paidfor</a></b><br>A receipt for your PC: which parts run slower than what you paid for.</td>
+</tr>
+</table>
 
-These three are the newest:
+All free, no accounts. slowport has only been tried on USB 2 hardware so far, and stuckat60 not yet on a real 144 Hz monitor. If you have one, tell me how it went.
 
-- [peephole](https://github.com/z00mggwp/peephole) shows which program used your microphone or camera, and when. `C#`
-- [slowport](https://github.com/z00mggwp/slowport) finds the USB socket, hub or cable that makes a fast disk slow. I have only been able to try it on USB 2 hardware so far. `C++`
-- [SesameDPI](https://github.com/z00mggwp/sesame-dpi) opens sites blocked by deep packet inspection, for the whole computer or only for some apps. `C#`
+## Why is it broken?
 
-I am also building two Linux desktops, [GobbOS](https://github.com/z00mggwp/gobbos) and [MekOS](https://github.com/z00mggwp/mekos). Both are betas, so run them in a virtual machine.
+### Windows and hardware
 
-![Profile views](https://komarev.com/ghpvc/?username=z00mggwp&label=profile+views&color=555555&style=flat)
+- [whowoke](https://github.com/z00mggwp/whowoke) tells what woke your Windows computer at night, and how to stop it. `Rust`
+- [whopopped](https://github.com/z00mggwp/whopopped) tells which program stole your focus or flashed a black window. `C#`
+- [itworkedyesterday](https://github.com/z00mggwp/itworkedyesterday) shows what changed on a Windows PC just before the trouble began. `PowerShell`
+- [wontstart](https://github.com/z00mggwp/wontstart) tells why a Windows program does not start: missing DLL, Visual C++, .NET or `0xc000007b`. `C#`
+- [whatlocks](https://github.com/z00mggwp/whatlocks) tells you which program keeps a file or folder open when Windows cannot delete it. `PowerShell`
+- [undeletable](https://github.com/z00mggwp/undeletable) deletes files that Windows cannot delete because of their name, such as `nul`. `C`
+- [whatgrew](https://github.com/z00mggwp/whatgrew) remembers your disk and tells which folders grew since last time. `C++`
+- [fakestick](https://github.com/z00mggwp/fakestick) finds out whether a 2 TB USB stick really holds 2 TB. `C#`
+- [whoselag](https://github.com/z00mggwp/whoselag) tells whether lag comes from your Wi-Fi, your provider or the server. `Go`
 
-### In the browser
+### Servers, Docker and Linux
+
+- [ufwlied](https://github.com/z00mggwp/ufwlied) shows which Docker ports the internet can reach although your firewall says no. `Go`
+- [losable](https://github.com/z00mggwp/losable) shows which data your Docker containers lose when they are recreated. `Rust`
+- [slowstop](https://github.com/z00mggwp/slowstop) finds out why `docker stop` takes 10 seconds, and what to change. `Go`
+- [keyrefused](https://github.com/z00mggwp/keyrefused) finds out on the server why it says "Permission denied (publickey)". `Shell`
+- [sshdoctor](https://github.com/z00mggwp/sshdoctor) tells why a server refuses your SSH key, and the command that fixes it. `Shell`
+- [certdoctor](https://github.com/z00mggwp/certdoctor) tells why a site opens in the browser but fails in curl, Java and Android. `Go`
+- [whichblock](https://github.com/z00mggwp/whichblock) tells which nginx location answers an address, and why. `Perl`
+- [portleak](https://github.com/z00mggwp/portleak) finds Docker ports that are open to everyone although your firewall is on. `Go`
+- [whykilled](https://github.com/z00mggwp/whykilled) tells in plain words why Linux ended your program (`Killed`, exit code 137). `Rust`
+
+### Code and databases
+
+- [whynoindex](https://github.com/z00mggwp/whynoindex) tells you why Postgres does not use your index, and what to do. `SQL`
+- [ripple](https://github.com/z00mggwp/ripple) shows why a small change compiles half of your Elixir project again. `Elixir`
+- [silentspring](https://github.com/z00mggwp/silentspring) finds `@Transactional`, `@Async` and other Spring annotations that silently do nothing. `Java`
+- [sessionjam](https://github.com/z00mggwp/sessionjam) finds the PHP pages that make each other wait for the session. `PHP`
+- [permblame](https://github.com/z00mggwp/permblame) shows which library brought each permission into an Android app. `Kotlin`
+- [overpacked](https://github.com/z00mggwp/overpacked) finds the dependencies your Swift package downloads for nothing. `Swift`
+- [whichplugin](https://github.com/z00mggwp/whichplugin) finds the WordPress plugin that slows down or breaks a site, without visitors noticing. `PHP`
+- [whomapped.nvim](https://github.com/z00mggwp/whomapped.nvim) shows which Neovim plugin took your key, and which keys are slow because of another one. `Lua`
+- [flashhog](https://github.com/z00mggwp/flashhog) shows what fills the flash and the RAM of an Arduino sketch, and what you can save. `Go`
+- [wrongpin](https://github.com/z00mggwp/wrongpin) tells you while compiling that an ESP32 or Arduino pin cannot do what you want. `C++`
+
+### Games and streaming
+
+- [modmedic](https://github.com/z00mggwp/modmedic) looks into a Minecraft mods folder and tells which file keeps the game from starting. `Java`
+- [whichjava](https://github.com/z00mggwp/whichjava) tells which Java a jar needs and which installed one can run it, also for Minecraft servers. `Java`
+- [padproof](https://github.com/z00mggwp/padproof) is a Godot add-on that tells whether your menu can be played with a controller, as on a Steam Deck. `GDScript`
+- [trojanoof](https://github.com/z00mggwp/trojanoof) is a Roblox Studio plugin that finds backdoors in free models. `Luau`
+- [exportproof](https://github.com/z00mggwp/exportproof) is a Blender add-on that finds invisible faces, wrong scale and lost textures before you export to a game engine. `Python`
+- [takecheck](https://github.com/z00mggwp/takecheck) is an OBS plugin that notices a muted microphone or a black picture while you record. `C++`
+
+### Pictures, print, music and 3D
+
+- [renderhog](https://github.com/z00mggwp/renderhog) finds what makes your Blender render slow, by rendering without it. `Python`
+- [bleedcheck](https://github.com/z00mggwp/bleedcheck) is a Krita plugin that checks whether a picture is ready for the printer: bleed, resolution, colours, ink. `Python`
+- [cutproof](https://github.com/z00mggwp/cutproof) checks in Inkscape whether a drawing is ready for the laser cutter: lines cut twice, open outlines, forgotten dots. `Python`
+- [stlmedic](https://github.com/z00mggwp/stlmedic) tells why a 3D model does not print well, and repairs it. `Rust`
+- [canyouplayit](https://github.com/z00mggwp/canyouplayit) is a MuseScore plugin that finds what no human can play: chords for three hands, notes without a breath. `QML`
+- [fontgap](https://github.com/z00mggwp/fontgap) finds the characters in your translations and subtitles that your font cannot show, before your players see boxes. `Rust`
+- [twinhues](https://github.com/z00mggwp/twinhues) finds the groups in a plot that look the same to colour blind people. `R`
+- [clipvise](https://github.com/z00mggwp/clipvise) squeezes a video under the size limit of Discord or e-mail. `C++`
+
+### Tables, subtitles and phones
+
+- [oddcell](https://github.com/z00mggwp/oddcell) finds the cell in LibreOffice Calc that does not fit the ones around it. `Python`
+- [sumthing-wrong](https://github.com/z00mggwp/sumthing-wrong) finds out why a LibreOffice sheet calculates something else than you think. `LibreOffice Basic`
+- [csv-doctor](https://github.com/z00mggwp/csv-doctor) tells you which line of a CSV breaks the import, and writes a clean copy. `Python`
+- [sub-fix](https://github.com/z00mggwp/sub-fix) repairs subtitles that are late, drifting or full of broken letters. `Python`
+- [whosead](https://github.com/z00mggwp/whosead) names the Android app behind a pop-up ad. `Kotlin`
+
+## In the browser
 
 Nothing is uploaded, the files stay on your computer.
 
@@ -27,7 +99,7 @@ Nothing is uploaded, the files stay on your computer.
 - [crumple](https://z00mggwp.github.io/crumple/): turn a picture into a moving paper cut-out
 - [split-fair](https://z00mggwp.github.io/split-fair/) and [sub-tracker](https://z00mggwp.github.io/sub-tracker/): shared expenses, and what subscriptions cost a year
 
-### Forks
+## Old favourites, repaired
 
 The original projects are archived or have gone quiet. I fix bugs that were still open in their issue lists.
 
@@ -48,58 +120,11 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [fluent-ffmpeg](https://github.com/z00mggwp/node-fluent-ffmpeg): ffmpeg from Node.js, working with ffmpeg 7 and 8. `JavaScript`
 - [push.js](https://github.com/z00mggwp/push.js): browser notifications, with clicks that work on Android. `JavaScript`
 
-### Finding out why something broke
+## Two Linux desktops
 
-- [whowoke](https://github.com/z00mggwp/whowoke) tells what woke your Windows computer at night, and how to stop it. `Rust`
-- [whopopped](https://github.com/z00mggwp/whopopped) tells which program stole your focus or flashed a black window. `C#`
-- [itworkedyesterday](https://github.com/z00mggwp/itworkedyesterday) shows what changed on a Windows PC just before the trouble began. `PowerShell`
-- [fakestick](https://github.com/z00mggwp/fakestick) finds out whether a 2 TB USB stick really holds 2 TB. `C#`
-- [whosead](https://github.com/z00mggwp/whosead) names the Android app behind a pop-up ad. `Kotlin`
-- [clipvise](https://github.com/z00mggwp/clipvise) squeezes a video under the size limit of Discord or e-mail. `C++`
-- [whichplugin](https://github.com/z00mggwp/whichplugin) finds the WordPress plugin that slows down or breaks a site, without visitors noticing. `PHP`
-- [takecheck](https://github.com/z00mggwp/takecheck) is an OBS plugin that notices a muted microphone or a black picture while you record. `C++`
-- [wontscan](https://github.com/z00mggwp/wontscan) tells you why your QR code will not scan, before you print it. `JavaScript`
-- [stuckat60](https://github.com/z00mggwp/stuckat60) finds out why your 144 Hz monitor runs at 60 and fixes what it can. `C#`
-- [keyrefused](https://github.com/z00mggwp/keyrefused) finds out on the server why it says "Permission denied (publickey)". `Shell`
-- [slowstop](https://github.com/z00mggwp/slowstop) finds out why `docker stop` takes 10 seconds, and what to change. `Go`
-- [sessionjam](https://github.com/z00mggwp/sessionjam) finds the PHP pages that make each other wait for the session. `PHP`
-- [ripple](https://github.com/z00mggwp/ripple) shows why a small change compiles half of your Elixir project again. `Elixir`
-- [silentspring](https://github.com/z00mggwp/silentspring) finds `@Transactional`, `@Async` and other Spring annotations that silently do nothing. `Java`
-- [twinhues](https://github.com/z00mggwp/twinhues) finds the groups in a plot that look the same to colour blind people. `R`
-- [whynoindex](https://github.com/z00mggwp/whynoindex) tells you why Postgres does not use your index, and what to do. `SQL`
-- [overpacked](https://github.com/z00mggwp/overpacked) finds the dependencies your Swift package downloads for nothing. `Swift`
-- [renderhog](https://github.com/z00mggwp/renderhog) finds what makes your Blender render slow, by rendering without it. `Python`
-- [flashhog](https://github.com/z00mggwp/flashhog) shows what fills the flash and the RAM of an Arduino sketch, and what you can save. `Go`
-- [whomapped.nvim](https://github.com/z00mggwp/whomapped.nvim) shows which Neovim plugin took your key, and which keys are slow because of another one. `Lua`
-- [whichblock](https://github.com/z00mggwp/whichblock) tells which nginx location answers an address, and why. `Perl`
-- [paidfor](https://github.com/z00mggwp/paidfor) prints a receipt for your PC: which parts run slower than what you paid for. `C#`
-- [permblame](https://github.com/z00mggwp/permblame) shows which library brought each permission into an Android app. `Kotlin`
-- [losable](https://github.com/z00mggwp/losable) shows which data your Docker containers lose when they are recreated. `Rust`
-- [oddcell](https://github.com/z00mggwp/oddcell) finds the cell in LibreOffice Calc that does not fit the ones around it. `Python`
-- [ufwlied](https://github.com/z00mggwp/ufwlied) shows which Docker ports the internet can reach although your firewall says no. `Go`
-- [bleedcheck](https://github.com/z00mggwp/bleedcheck) is a Krita plugin that checks whether a picture is ready for the printer: bleed, resolution, colours, ink. `Python`
-- [canyouplayit](https://github.com/z00mggwp/canyouplayit) is a MuseScore plugin that finds what no human can play: chords for three hands, notes without a breath. `QML`
-- [fontgap](https://github.com/z00mggwp/fontgap) finds the characters in your translations and subtitles that your font cannot show, before your players see boxes. `Rust`
-- [cutproof](https://github.com/z00mggwp/cutproof) checks in Inkscape whether a drawing is ready for the laser cutter: lines cut twice, open outlines, forgotten dots. `Python`
-- [sumthing-wrong](https://github.com/z00mggwp/sumthing-wrong) finds out why a LibreOffice sheet calculates something else than you think. `LibreOffice Basic`
-- [wrongpin](https://github.com/z00mggwp/wrongpin) tells you while compiling that an ESP32 or Arduino pin cannot do what you want. `C++`
-- [trojanoof](https://github.com/z00mggwp/trojanoof) is a Roblox Studio plugin that finds backdoors in free models. `Luau`
-- [padproof](https://github.com/z00mggwp/padproof) is a Godot add-on that tells whether your menu can be played with a controller, as on a Steam Deck. `GDScript`
-- [exportproof](https://github.com/z00mggwp/exportproof) is a Blender add-on that finds invisible faces, wrong scale and lost textures before you export to a game engine. `Python`
-- [whatgrew](https://github.com/z00mggwp/whatgrew) remembers your disk and tells which folders grew since last time. `C++`
-- [wontstart](https://github.com/z00mggwp/wontstart) tells why a Windows program does not start: missing DLL, Visual C++, .NET or `0xc000007b`. `C#`
-- [whoselag](https://github.com/z00mggwp/whoselag) tells whether lag comes from your Wi-Fi, your provider or the server. `Go`
-- [whatlocks](https://github.com/z00mggwp/whatlocks) tells you which program keeps a file or folder open when Windows cannot delete it. `PowerShell`
-- [undeletable](https://github.com/z00mggwp/undeletable) deletes files that Windows cannot delete because of their name, such as `nul`. `C`
-- [whykilled](https://github.com/z00mggwp/whykilled) tells in plain words why Linux ended your program (`Killed`, exit code 137). `Rust`
-- [sshdoctor](https://github.com/z00mggwp/sshdoctor) tells why a server refuses your SSH key, and the command that fixes it. `Shell`
-- [certdoctor](https://github.com/z00mggwp/certdoctor) tells why a site opens in the browser but fails in curl, Java and Android. `Go`
-- [modmedic](https://github.com/z00mggwp/modmedic) looks into a Minecraft mods folder and tells which file keeps the game from starting. `Java`
-- [whichjava](https://github.com/z00mggwp/whichjava) tells which Java a jar needs and which installed one can run it, also for Minecraft servers. `Java`
-- [portleak](https://github.com/z00mggwp/portleak) finds Docker ports that are open to everyone although your firewall is on. `Go`
-- [stlmedic](https://github.com/z00mggwp/stlmedic) tells why a 3D model does not print well, and repairs it. `Rust`
-- [csv-doctor](https://github.com/z00mggwp/csv-doctor) tells you which line of a CSV breaks the import, and writes a clean copy. `Python`
-- [sub-fix](https://github.com/z00mggwp/sub-fix) repairs subtitles that are late, drifting or full of broken letters. `Python`
+[GobbOS](https://github.com/z00mggwp/gobbos) is green and full of goblins, [MekOS](https://github.com/z00mggwp/mekos) is calm and also opens `.exe` files. Both are betas, so run them in a virtual machine.
+
+## And the rest
 
 <details>
 <summary>Files, streaming and a game</summary>
@@ -133,3 +158,5 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 </details>
 
 If you want to help, there are [small issues to start with](https://github.com/search?q=user%3Az00mggwp+label%3A%22good+first+issue%22+state%3Aopen&type=issues). [@Ayushsingh0002](https://github.com/Ayushsingh0002) and [@AAD0098](https://github.com/AAD0098) have already sent pull requests, thank you.
+
+![Profile views](https://komarev.com/ghpvc/?username=z00mggwp&label=profile+views&color=555555&style=flat)
