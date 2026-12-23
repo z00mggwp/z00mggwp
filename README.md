@@ -47,6 +47,7 @@ All free, no accounts. slowport has only been tried on USB 2 hardware so far, an
 
 ### Code and databases
 
+- [whyignored](https://github.com/z00mggwp/whyignored) tells you why your `.gitignore` does not work, and which line to change. `Perl`
 - [whynoindex](https://github.com/z00mggwp/whynoindex) tells you why Postgres does not use your index, and what to do. `SQL`
 - [ripple](https://github.com/z00mggwp/ripple) shows why a small change compiles half of your Elixir project again. `Elixir`
 - [silentspring](https://github.com/z00mggwp/silentspring) finds `@Transactional`, `@Async` and other Spring annotations that silently do nothing. `Java`
