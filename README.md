@@ -31,6 +31,7 @@ Nothing is uploaded, the files stay on your computer.
 
 The original projects are archived or have gone quiet. I fix bugs that were still open in their issue lists.
 
+- [jsoniter](https://github.com/z00mggwp/jsoniter): the archived json-iterator for Go, without its crashes and wrong results. One line in go.mod, no code changes. `Go`
 - [flexbox-layout](https://github.com/z00mggwp/flexbox-layout): Google's archived FlexboxLayout for Android, without its crashes in RecyclerView and with a gap. `Java`
 - [draggable](https://github.com/z00mggwp/draggable): drag and drop for web pages. Works with the keyboard, and the item stays under the pointer on zoomed pages. `JavaScript`
 - [terminalizer](https://github.com/z00mggwp/terminalizer): makes GIFs of your terminal. No Electron any more, so it installs in seconds and works in Docker. `JavaScript`
