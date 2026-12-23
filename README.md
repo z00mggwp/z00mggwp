@@ -55,6 +55,7 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [clipvise](https://github.com/z00mggwp/clipvise) squeezes a video under the size limit of Discord or e-mail. `C++`
 - [whichplugin](https://github.com/z00mggwp/whichplugin) finds the WordPress plugin that slows down or breaks a site, without visitors noticing. `PHP`
 - [takecheck](https://github.com/z00mggwp/takecheck) is an OBS plugin that notices a muted microphone or a black picture while you record. `C++`
+- [ufwlied](https://github.com/z00mggwp/ufwlied) shows which Docker ports the internet can reach although your firewall says no. `Go`
 - [bleedcheck](https://github.com/z00mggwp/bleedcheck) is a Krita plugin that checks whether a picture is ready for the printer: bleed, resolution, colours, ink. `Python`
 - [canyouplayit](https://github.com/z00mggwp/canyouplayit) is a MuseScore plugin that finds what no human can play: chords for three hands, notes without a breath. `QML`
 - [fontgap](https://github.com/z00mggwp/fontgap) finds the characters in your translations and subtitles that your font cannot show, before your players see boxes. `Rust`
