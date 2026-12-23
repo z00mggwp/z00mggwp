@@ -31,6 +31,7 @@ Nothing is uploaded, the files stay on your computer.
 
 The original projects are archived or have gone quiet. I fix bugs that were still open in their issue lists.
 
+- [PanModal](https://github.com/z00mggwp/PanModal): Slack's archived bottom sheet for iOS, which stayed empty since iOS 17.1. Works up to iOS 26 again. `Swift`
 - [jsoniter](https://github.com/z00mggwp/jsoniter): the archived json-iterator for Go, without its crashes and wrong results. One line in go.mod, no code changes. `Go`
 - [flexbox-layout](https://github.com/z00mggwp/flexbox-layout): Google's archived FlexboxLayout for Android, without its crashes in RecyclerView and with a gap. `Java`
 - [draggable](https://github.com/z00mggwp/draggable): drag and drop for web pages. Works with the keyboard, and the item stays under the pointer on zoomed pages. `JavaScript`
