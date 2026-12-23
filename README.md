@@ -56,6 +56,8 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [clipvise](https://github.com/z00mggwp/clipvise) squeezes a video under the size limit of Discord or e-mail. `C++`
 - [whichplugin](https://github.com/z00mggwp/whichplugin) finds the WordPress plugin that slows down or breaks a site, without visitors noticing. `PHP`
 - [takecheck](https://github.com/z00mggwp/takecheck) is an OBS plugin that notices a muted microphone or a black picture while you record. `C++`
+- [overpacked](https://github.com/z00mggwp/overpacked) finds the dependencies your Swift package downloads for nothing. `Swift`
+- [renderhog](https://github.com/z00mggwp/renderhog) finds what makes your Blender render slow, by rendering without it. `Python`
 - [flashhog](https://github.com/z00mggwp/flashhog) shows what fills the flash and the RAM of an Arduino sketch, and what you can save. `Go`
 - [whomapped.nvim](https://github.com/z00mggwp/whomapped.nvim) shows which Neovim plugin took your key, and which keys are slow because of another one. `Lua`
 - [whichblock](https://github.com/z00mggwp/whichblock) tells which nginx location answers an address, and why. `Perl`
