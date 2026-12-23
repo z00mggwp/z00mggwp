@@ -31,6 +31,7 @@ Nothing is uploaded, the files stay on your computer.
 
 The original projects are archived or have gone quiet. I fix bugs that were still open in their issue lists.
 
+- [flexbox-layout](https://github.com/z00mggwp/flexbox-layout): Google's archived FlexboxLayout for Android, without its crashes in RecyclerView and with a gap. `Java`
 - [draggable](https://github.com/z00mggwp/draggable): drag and drop for web pages. Works with the keyboard, and the item stays under the pointer on zoomed pages. `JavaScript`
 - [terminalizer](https://github.com/z00mggwp/terminalizer): makes GIFs of your terminal. No Electron any more, so it installs in seconds and works in Docker. `JavaScript`
 - [tui.editor](https://github.com/z00mggwp/tui.editor): Markdown and WYSIWYG editor for web pages. Works with React 18 and 19, and sends no statistics. `TypeScript`
@@ -55,6 +56,8 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [clipvise](https://github.com/z00mggwp/clipvise) squeezes a video under the size limit of Discord or e-mail. `C++`
 - [whichplugin](https://github.com/z00mggwp/whichplugin) finds the WordPress plugin that slows down or breaks a site, without visitors noticing. `PHP`
 - [takecheck](https://github.com/z00mggwp/takecheck) is an OBS plugin that notices a muted microphone or a black picture while you record. `C++`
+- [losable](https://github.com/z00mggwp/losable) shows which data your Docker containers lose when they are recreated. `Rust`
+- [oddcell](https://github.com/z00mggwp/oddcell) finds the cell in LibreOffice Calc that does not fit the ones around it. `Python`
 - [ufwlied](https://github.com/z00mggwp/ufwlied) shows which Docker ports the internet can reach although your firewall says no. `Go`
 - [bleedcheck](https://github.com/z00mggwp/bleedcheck) is a Krita plugin that checks whether a picture is ready for the printer: bleed, resolution, colours, ink. `Python`
 - [canyouplayit](https://github.com/z00mggwp/canyouplayit) is a MuseScore plugin that finds what no human can play: chords for three hands, notes without a breath. `QML`
