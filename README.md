@@ -2,26 +2,23 @@
 
 I mostly build small programs that answer one annoying question: **why is this broken?** Part-time dev in Malatya, Türkiye.
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/z00mggwp/stuckat60"><img src="img/stuckat60.png" alt="stuckat60"></a><br><b><a href="https://github.com/z00mggwp/stuckat60">stuckat60</a></b><br>Why your 144 Hz monitor runs at 60, and a button to fix it.</td>
-<td width="50%" valign="top"><a href="https://github.com/z00mggwp/wontscan"><img src="img/wontscan.png" alt="wontscan"></a><br><b><a href="https://github.com/z00mggwp/wontscan">wontscan</a></b><br>Why your QR code will not scan, before you print 5,000 of them.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/z00mggwp/peephole"><img src="img/peephole.png" alt="peephole"></a><br><b><a href="https://github.com/z00mggwp/peephole">peephole</a></b><br>Which program used your microphone or camera, and when.</td>
-<td width="50%" valign="top"><a href="https://github.com/z00mggwp/sesame-dpi"><img src="img/sesame-dpi.png" alt="sesame-dpi"></a><br><b><a href="https://github.com/z00mggwp/sesame-dpi">SesameDPI</a></b><br>Opens sites blocked by deep packet inspection, for all or only some apps.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/z00mggwp/slowport"><img src="img/slowport.png" alt="slowport"></a><br><b><a href="https://github.com/z00mggwp/slowport">slowport</a></b><br>The USB socket, hub or cable that makes a fast disk slow.</td>
-<td width="50%" valign="top"><a href="https://github.com/z00mggwp/paidfor"><img src="img/paidfor.png" alt="paidfor"></a><br><b><a href="https://github.com/z00mggwp/paidfor">paidfor</a></b><br>A receipt for your PC: which parts run slower than what you paid for.</td>
-</tr>
-</table>
+## Active projects
+
+- [**ForkCode**](https://github.com/z00mggwp/forkcode): coding agent for Windows with its own editor. Works with Ollama and most providers, and asks before it runs anything. `C#`
+- [**Kızıl**](https://github.com/z00mggwp/kizil): a browser written in Rust for old and slow computers, a project by [Ozispro](https://github.com/Ozispro/kizil). I contribute CSS and HTML support to its engine. `Rust`
+- [**storyreel**](https://github.com/z00mggwp/storyreel): turns a story into a vertical video with voice and captions. `Python`
+- [**mcp-skim**](https://github.com/z00mggwp/mcp-skim): MCP server that gives coding agents file outlines and compact search, so they read less. `npx mcp-skim`
+
+If you want to help, there are [small issues to start with](https://github.com/search?q=user%3Az00mggwp+archived%3Afalse+label%3A%22good+first+issue%22+state%3Aopen&type=issues). [@AAD0098](https://github.com/AAD0098), [@Ayushsingh0002](https://github.com/Ayushsingh0002) and [@GodBoii](https://github.com/GodBoii) have already sent pull requests, thank you.
+
+## Earlier projects
+
+These are no longer actively developed. The code and releases stay available.
+
+<details>
+<summary>Show the list</summary>
 
 The Windows programs also install with [Scoop](https://github.com/z00mggwp/scoop-bucket): 19 of them, one command each.
-
-All free, no accounts. slowport has only been tried on USB 2 hardware so far, and stuckat60 not yet on a real 144 Hz monitor. If you have one, tell me how it went.
-
-## Why is it broken?
 
 ### Windows and hardware
 
@@ -89,7 +86,7 @@ All free, no accounts. slowport has only been tried on USB 2 hardware so far, an
 - [sub-fix](https://github.com/z00mggwp/sub-fix) repairs subtitles that are late, drifting or full of broken letters. `Python`
 - [whosead](https://github.com/z00mggwp/whosead) names the Android app behind a pop-up ad. `Kotlin`
 
-## In the browser
+### In the browser
 
 Nothing is uploaded, the files stay on your computer.
 
@@ -102,9 +99,9 @@ Nothing is uploaded, the files stay on your computer.
 - [crumple](https://z00mggwp.github.io/crumple/): turn a picture into a moving paper cut-out
 - [split-fair](https://z00mggwp.github.io/split-fair/) and [sub-tracker](https://z00mggwp.github.io/sub-tracker/): shared expenses, and what subscriptions cost a year
 
-## Old favourites, repaired
+### Old favourites, repaired
 
-The original projects are archived or have gone quiet. I fix bugs that were still open in their issue lists.
+The original projects are archived or have gone quiet. I fixed bugs that were still open in their issue lists.
 
 - [PySnooper](https://github.com/z00mggwp/PySnooper): the archived debugger that logs every line and variable. Now follows async code, and whole scripts without changing them. `Python`
 - [PanModal](https://github.com/z00mggwp/PanModal): Slack's archived bottom sheet for iOS, which stayed empty since iOS 17.1. Works up to iOS 26 again. `Swift`
@@ -124,14 +121,11 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [fluent-ffmpeg](https://github.com/z00mggwp/node-fluent-ffmpeg): ffmpeg from Node.js, working with ffmpeg 7 and 8. `JavaScript`
 - [push.js](https://github.com/z00mggwp/push.js): browser notifications, with clicks that work on Android. `JavaScript`
 
-## Two Linux desktops
+### Two Linux desktops
 
 [GobbOS](https://github.com/z00mggwp/gobbos) is green and full of goblins, [MekOS](https://github.com/z00mggwp/mekos) is calm and also opens `.exe` files. Both are betas, so run them in a virtual machine.
 
-## And the rest
-
-<details>
-<summary>Files, streaming and a game</summary>
+### Files, streaming and a game
 
 - [photo-sorter](https://github.com/z00mggwp/photo-sorter) puts years of photos into date folders, shows the plan first and can undo it. `Python`
 - [bitrot-watch](https://github.com/z00mggwp/bitrot-watch) finds files that silently broke before your backup copies the damage. `Python`
@@ -142,16 +136,11 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [chess-stream-overlay](https://z00mggwp.github.io/chess-stream-overlay/) shows live Chess.com and Lichess ratings.
 - [Overlay Wizard](https://z00mggwp.github.io/obs-overlay-wizard/) makes a set of OBS overlays from five answers.
 - [gobvoice](https://github.com/z00mggwp/gobvoice) turns your voice into a goblin, a robot or a far-away radio, for recordings and live. `Python`
-- [storyreel](https://github.com/z00mggwp/storyreel) turns a story into a vertical video with voice and captions. `Python`
 - [meltdown](https://github.com/z00mggwp/meltdown) is a game: three minutes alone with a reactor, in your terminal. `C`
 
-</details>
 
-<details>
-<summary>Tools for coding agents and language models</summary>
+### Tools for coding agents and language models
 
-- [ForkCode](https://github.com/z00mggwp/forkcode): coding agent for Windows with its own editor. Works with Ollama and most providers, and asks before it runs anything. `C#`
-- [mcp-skim](https://github.com/z00mggwp/mcp-skim): MCP server that gives coding agents file outlines and compact search, so they read less. `npx mcp-skim`
 - [mcp-probe](https://github.com/z00mggwp/mcp-probe): tests any MCP server and shows what its tools cost in tokens. `npx mcp-server-probe`
 - [agentrules](https://github.com/z00mggwp/agentrules): one rules folder, synced to every coding agent's format. `npx @z00m/agentrules`
 - [skillcheck](https://github.com/z00mggwp/skillcheck): security check for agent skills before you install them. `npx agent-skillcheck`
@@ -161,7 +150,5 @@ The original projects are archived or have gone quiet. I fix bugs that were stil
 - [strip-think](https://github.com/z00mggwp/strip-think): removes reasoning blocks from streamed model output.
 
 </details>
-
-If you want to help, there are [small issues to start with](https://github.com/search?q=user%3Az00mggwp+label%3A%22good+first+issue%22+state%3Aopen&type=issues). [@Ayushsingh0002](https://github.com/Ayushsingh0002) and [@AAD0098](https://github.com/AAD0098) have already sent pull requests, thank you.
 
 ![Profile views](https://komarev.com/ghpvc/?username=z00mggwp&label=profile+views&color=555555&style=flat)
