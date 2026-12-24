@@ -8,6 +8,7 @@ I mostly build small programs that answer one annoying question: **why is this b
 - [**Kızıl**](https://github.com/z00mggwp/kizil): a browser written in Rust for old and slow computers, a project by [Ozispro](https://github.com/Ozispro/kizil). I contribute CSS and HTML support to its engine. `Rust`
 - [**storyreel**](https://github.com/z00mggwp/storyreel): turns a story into a vertical video with voice and captions. `Python`
 - [**mcp-skim**](https://github.com/z00mggwp/mcp-skim): MCP server that gives coding agents file outlines and compact search, so they read less. `npx mcp-skim`
+- [**neoldu**](https://github.com/z00mggwp/neoldu): explains the error in your terminal, in Turkish or English, without going online. `Python`
 
 If you want to help, there are [small issues to start with](https://github.com/search?q=user%3Az00mggwp+archived%3Afalse+label%3A%22good+first+issue%22+state%3Aopen&type=issues). [@AAD0098](https://github.com/AAD0098), [@Ayushsingh0002](https://github.com/Ayushsingh0002) and [@GodBoii](https://github.com/GodBoii) have already sent pull requests, thank you.
 
