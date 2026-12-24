@@ -4,13 +4,28 @@ I mostly build small programs that answer one annoying question: **why is this b
 
 ## Active projects
 
+- [**storyreel**](https://github.com/z00mggwp/storyreel): turns a story into ready-to-post vertical videos with voice and captions, in one command. `Python`
 - [**ForkCode**](https://github.com/z00mggwp/forkcode): coding agent for Windows with its own editor. Works with Ollama and most providers, and asks before it runs anything. `C#`
-- [**Kızıl**](https://github.com/z00mggwp/kizil): a browser written in Rust for old and slow computers, a project by [Ozispro](https://github.com/Ozispro/kizil). I contribute CSS and HTML support to its engine. `Rust`
-- [**storyreel**](https://github.com/z00mggwp/storyreel): turns a story into a vertical video with voice and captions. `Python`
-- [**mcp-skim**](https://github.com/z00mggwp/mcp-skim): MCP server that gives coding agents file outlines and compact search, so they read less. `npx mcp-skim`
 - [**neoldu**](https://github.com/z00mggwp/neoldu): explains the error in your terminal, in Turkish or English, without going online. `Python`
+- [**mcp-skim**](https://github.com/z00mggwp/mcp-skim): MCP server that gives coding agents file outlines and compact search, so they read less. `npx mcp-skim`
+- [**TekKapı**](https://github.com/z00mggwp/tekkapi): customisable launcher for roleplay game servers; players can only join through it.
 
-If you want to help, there are [small issues to start with](https://github.com/search?q=user%3Az00mggwp+archived%3Afalse+label%3A%22good+first+issue%22+state%3Aopen&type=issues). [@AAD0098](https://github.com/AAD0098), [@Ayushsingh0002](https://github.com/Ayushsingh0002) and [@GodBoii](https://github.com/GodBoii) have already sent pull requests, thank you.
+## For everyday paperwork and apartment buildings (in Turkish)
+
+These keep your files on your own computer.
+
+- [**Fatura Dökümü**](https://github.com/z00mggwp/fatura-dokumu): a month of e-invoice XML files in, a VAT summary and Excel sheet out. [Try it](https://z00mggwp.github.io/fatura-dokumu/)
+- [**EYP Aç**](https://github.com/z00mggwp/eyp-ac): opens official correspondence packages (`.eyp`) and registered e-mail files in the browser. [Try it](https://z00mggwp.github.io/eyp-ac/)
+- [**Aidat Defteri**](https://github.com/z00mggwp/aidat-defteri): dues, debts, expenses and receipts for an apartment building. [Try it](https://z00mggwp.github.io/aidat-defteri/)
+- [**Kapıcı**](https://github.com/z00mggwp/kapici): reads licence plates and opens the gate for registered cars. `Self-hosted`
+
+## Contributions
+
+- [**Kızıl**](https://github.com/z00mggwp/kizil): a browser written in Rust for old and slow computers, a project by [Ozispro](https://github.com/Ozispro/kizil). I contribute CSS and HTML support to its engine.
+- [**Luna Translator**](https://github.com/VUILabsAI/Luna-Translator/pulls?q=is%3Apr+author%3Az00mggwp+is%3Amerged): merged fixes for audio playback on Android and for the backend.
+- [**humanoit**](https://github.com/azakhary/humanoit/pull/94): made reading the gcloud token work on Windows.
+
+If you want to help, there are [small issues to start with](https://github.com/search?q=user%3Az00mggwp+archived%3Afalse+label%3A%22good+first+issue%22+state%3Aopen&type=issues). [@AAD0098](https://github.com/AAD0098), [@Ayushsingh0002](https://github.com/Ayushsingh0002), [@GodBoii](https://github.com/GodBoii) and [@ShahadatTest](https://github.com/ShahadatTest) have already sent pull requests, thank you.
 
 ## Earlier projects
 
